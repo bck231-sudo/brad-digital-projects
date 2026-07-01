@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" role="img" aria-labelledby="title desc">
+  <title id="title">Generic campaign dashboard illustration</title>
+  <desc id="desc">A laptop screen showing simple dashboard blocks and charts.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7faf6"/>
+      <stop offset="1" stop-color="#dfe9df"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef4ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" fill="url(#bg)"/>
+  <circle cx="770" cy="104" r="58" fill="#f0d596" opacity=".75"/>
+  <circle cx="128" cy="482" r="76" fill="#bed1c2" opacity=".65"/>
+  <rect x="120" y="102" width="720" height="418" rx="28" fill="#1c3028"/>
+  <rect x="148" y="130" width="664" height="344" rx="16" fill="url(#screen)"/>
+  <rect x="286" y="520" width="388" height="38" rx="18" fill="#1c3028"/>
+  <rect x="220" y="556" width="520" height="24" rx="12" fill="#33473f"/>
+  <rect x="184" y="170" width="148" height="32" rx="8" fill="#255f47"/>
+  <rect x="184" y="226" width="150" height="178" rx="14" fill="#dfe9df"/>
+  <rect x="208" y="254" width="86" height="12" rx="6" fill="#698174"/>
+  <rect x="208" y="286" width="102" height="12" rx="6" fill="#9bb1a3"/>
+  <rect x="208" y="318" width="72" height="12" rx="6" fill="#9bb1a3"/>
+  <rect x="208" y="360" width="88" height="18" rx="9" fill="#b58a35"/>
+  <rect x="370" y="170" width="196" height="114" rx="16" fill="#ffffff" stroke="#d8dfd7" stroke-width="3"/>
+  <rect x="596" y="170" width="178" height="114" rx="16" fill="#ffffff" stroke="#d8dfd7" stroke-width="3"/>
+  <rect x="394" y="204" width="92" height="14" rx="7" fill="#698174"/>
+  <rect x="394" y="238" width="132" height="16" rx="8" fill="#255f47"/>
+  <rect x="620" y="204" width="76" height="14" rx="7" fill="#698174"/>
+  <rect x="620" y="238" width="108" height="16" rx="8" fill="#b58a35"/>
+  <rect x="370" y="314" width="404" height="118" rx="16" fill="#ffffff" stroke="#d8dfd7" stroke-width="3"/>
+  <path d="M404 392 C442 356 478 382 512 350 C548 316 590 362 626 336 C670 304 704 338 744 304" fill="none" stroke="#255f47" stroke-width="8" stroke-linecap="round"/>
+  <rect x="404" y="354" width="46" height="56" rx="8" fill="#dfe9df"/>
+  <rect x="468" y="374" width="46" height="36" rx="8" fill="#dfe9df"/>
+  <rect x="532" y="336" width="46" height="74" rx="8" fill="#dfe9df"/>
+  <rect x="596" y="362" width="46" height="48" rx="8" fill="#dfe9df"/>
+  <rect x="660" y="326" width="46" height="84" rx="8" fill="#dfe9df"/>
+</svg>
